@@ -571,7 +571,6 @@ const game = {
         x: Math.floor(Math.random() * this.config.getColsCount()),
         y: Math.floor(Math.random() * this.config.getRowsCount()),
       };
-      // Точка свободна, если на ней нет ни змейки, ни еды.
       if (!this.snake.isOnPoint(point) && !this.food.isOnPoint(point)) {
         return point;
       }
